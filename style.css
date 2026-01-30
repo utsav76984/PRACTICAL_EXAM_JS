@@ -1,0 +1,161 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+/* ===== BACKGROUND ===== */
+.body {
+    background: linear-gradient(
+            rgba(0, 0, 0, 0.55),
+            rgba(0, 0, 0, 0.65)
+        ),
+        url("./img/pexels-fauxels-3184306.jpg") center/cover no-repeat fixed;
+    min-height: 100vh;
+}
+
+/* ===== CARD ===== */
+.card {
+    border-radius: 18px;
+    border: none;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.45);
+    backdrop-filter: blur(6px);
+}
+
+/* ===== HEADING ===== */
+h2 {
+    letter-spacing: 1px;
+    color: #ffffff;
+}
+
+/* ===== INPUTS & SELECT ===== */
+input,
+textarea,
+select {
+    border-radius: 12px !important;
+    border: none !important;
+    padding: 12px !important;
+    outline: none !important;
+    transition: 0.3s ease-in-out;
+}
+
+input:focus,
+textarea:focus,
+select:focus {
+    box-shadow: 0 0 0 2px rgba(83, 183, 255, 0.6) !important;
+}
+
+/* ===== BUTTON ===== */
+.button-33 {
+    background: linear-gradient(135deg, #53b7ff, #3a7bd5);
+    border-radius: 100px;
+    box-shadow: rgba(72, 84, 154, 0.3) 0 -25px 18px -14px inset,
+        rgba(95, 129, 234, 0.2) 0 1px 2px,
+        rgba(90, 133, 234, 0.2) 0 2px 4px,
+        rgba(119, 132, 249, 0.2) 0 4px 8px,
+        rgba(83, 172, 224, 0.2) 0 8px 16px,
+        rgba(87, 124, 225, 0.2) 0 16px 32px;
+    color: #fff;
+    cursor: pointer;
+    padding: 10px 25px;
+    font-size: 16px;
+    font-weight: 600;
+    border: none;
+    transition: all 0.3s ease;
+}
+
+.button-33:hover {
+    transform: translateY(-2px) scale(1);
+    box-shadow: 0 12px 25px rgba(83, 183, 255, 0.5);
+}
+
+/* ===== FILTER DROPDOWN ===== */
+#filterPriority {
+    max-width: 300px;
+    margin-left: auto;
+    border-radius: 12px;
+    font-weight: 500;
+}
+
+/* ===== TABLE ===== */
+.table {
+    border-radius: 14px;
+    overflow: hidden;
+}
+
+.table thead {
+    background: linear-gradient(135deg, #3a7bd5, #53b7ff);
+    color: #fff;
+}
+
+.table thead th {
+    border: none;
+    text-align: center;
+}
+
+.table tbody tr {
+    transition: 0.3s ease;
+}
+
+.table tbody tr:hover {
+    background-color: rgba(83, 183, 255, 0.15);
+}
+
+.table td {
+    vertical-align: middle;
+    text-align: center;
+}
+
+/* ===== ACTION BUTTONS ===== */
+.btn-info {
+    background: linear-gradient(135deg, #36d1dc, #5b86e5);
+    border: none;
+    color: #fff;
+}
+
+.btn-danger {
+    background: linear-gradient(135deg, #ff416c, #ff4b2b);
+    border: none;
+}
+
+.btn-info:hover,
+.btn-danger:hover {
+    opacity: 0.9;
+    transform: scale(1.05);
+}
+
+/* ===== PRIORITY COLORS ===== */
+.priority-high {
+    color: #ff4b2b;
+    font-weight: 600;
+}
+
+.priority-medium {
+    color: #f9a825;
+    font-weight: 600;
+}
+
+.priority-low {
+    color: #2ecc71;
+    font-weight: 600;
+}
+
+/* ===== ALERT ===== */
+.alert {
+    border-radius: 14px;
+    font-weight: 500;
+    background: rgba(255, 255, 255, 0.85);
+    color: #000;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 576px) {
+    h2 {
+        font-size: 22px;
+    }
+
+    .table {
+        font-size: 14px;
+    }
+}
